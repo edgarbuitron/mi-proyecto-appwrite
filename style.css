@@ -1,0 +1,94 @@
+:root{
+  --accent:#457b9d;
+  --accent-2:#e63946;
+  --bg:#f7f7f7;
+  --text:#222;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, system-ui, Arial, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+.container{
+  width:min(1000px,92%);
+  margin:0 auto;
+  padding:24px;
+}
+
+.site-header{
+  background:white;
+  border-bottom:1px solid #e6e6e6;
+}
+.site-header .container{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+.brand{margin:12px 0; color:var(--accent-2)}
+nav a{
+  text-decoration:none;
+  color:var(--accent);
+  margin-left:12px;
+  padding:6px 8px;
+  border-radius:6px;
+}
+nav a.active, nav a:hover{
+  background:var(--accent);
+  color:white;
+}
+
+.hero{
+  text-align:center;
+  padding:40px 0;
+}
+.hero h2{margin:0 0 12px}
+.hero p.small{color:#666}
+button{
+  background:var(--accent);
+  color:white;
+  border:none;
+  padding:10px 14px;
+  border-radius:8px;
+  cursor:pointer;
+}
+.cards{
+  display:flex;
+  gap:16px;
+  margin-top:24px;
+  flex-wrap:wrap;
+}
+.card{
+  background:white;
+  padding:16px;
+  border-radius:8px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.04);
+  flex:1 1 200px;
+}
+
+.site-footer{
+  margin-top:48px;
+  color:#666;
+  padding:16px 0;
+  text-align:center;
+  font-size:14px;
+}
+
+form{
+  display:grid;
+  gap:12px;
+  max-width:520px;
+}
+label{display:flex;flex-direction:column;gap:6px}
+input, textarea{
+  padding:8px;
+  border-radius:6px;
+  border:1px solid #ddd;
+}
+.small{font-size:13px;color:#666}

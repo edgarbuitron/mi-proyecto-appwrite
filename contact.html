@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacto - Mi Sitio Multipágina</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">Mi Sitio</h1>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="about.html">Acerca</a>
+        <a href="contact.html" class="active">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Contáctame</h2>
+      <p>Rellena el formulario y pulsa Enviar. (Este ejemplo solo muestra una confirmación en pantalla.)</p>
+
+      <form id="contactForm">
+        <label>
+          Nombre:
+          <input type="text" id="name" required>
+        </label>
+        <label>
+          Correo:
+          <input type="email" id="email" required>
+        </label>
+        <label>
+          Mensaje:
+          <textarea id="message" rows="4" required></textarea>
+        </label>
+        <button type="submit">Enviar</button>
+      </form>
+
+      <p id="formResult" class="small"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Mi Sitio — Desplegado con Appwrite</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
